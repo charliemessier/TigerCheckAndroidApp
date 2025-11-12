@@ -1,0 +1,28 @@
+﻿# ---- Android/IntelliJ/Gradle ----
+*.iml
+.gradle/
+local.properties
+
+# IntelliJ / Android Studio
+.idea/
+# (If you want to keep some .idea files, you can whitelist specific ones later)
+
+# OS / Editor
+.DS_Store
+*.log
+
+# Build outputs
+**/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Signing files
+*.jks
+*.keystore
+
+# Google services (uncomment if you use it and don't want to commit)
+# google-services.json
+
+# Profilers / misc
+*.hprof
